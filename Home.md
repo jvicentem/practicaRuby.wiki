@@ -1,7 +1,7 @@
 # **Práctica obligatoria evaluable: Procesamiento de documentos científicos**
 
 ## Descripción
-Se quiere disponer de un programa en Haskell que sea capaz de procesar una colección de
+Se quiere disponer de un programa en Ruby que sea capaz de procesar una colección de
 documentos científicos con el fin de conocer diferente información relacionada con ellos. 
 
 El formato de cada documento es el siguiente:
