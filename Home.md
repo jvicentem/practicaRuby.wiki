@@ -41,31 +41,31 @@ acrónimo.
 8. Dado el nombre de una revista, mostrar toda la información de los artículos publicados en
 dicha revista. La información para cada artículo debe mostrarse como sigue:
 
-_- - - - - - - - - - - - - - -_
+> _- - - - - - - - - - - - - - -_
 
-_Title: Texto correspondiente al título (Año publicación)_
+> _Title: Texto correspondiente al título (Año publicación)_
 
-_Abstract: Texto correspondiente al resumen_
+> _Abstract: Texto correspondiente al resumen_
 
-_Section number: Número entero indicando el número de secciones_
+> _Section number: Número entero indicando el número de secciones_
 
-_Sections: (El listado de las diferentes secciones)_
+> _Sections: (El listado de las diferentes secciones)_
 
 Si se trata de un documento de Wikipedia, se tiene que mostrar así:
 
-_- - - - - - - - - - - - - - -_
+> _- - - - - - - - - - - - - - -_
 
-_Title: Texto correspondiente al título (Año publicación)_
+> _Title: Texto correspondiente al título (Año publicación)_
 
-_Introduction : Texto correspondiente al resumen_
+> _Introduction : Texto correspondiente al resumen_
 
-_Section number : Número entero indicando el número de secciones_
+> _Section number : Número entero indicando el número de secciones_
 
-_Sections:_
+> _Sections:_
 
-_El listado de las diferentes secciones_
+> _El listado de las diferentes secciones_
 
-_- - - - - - - - - - - - - - -_
+> _- - - - - - - - - - - - - - -_
 
 9. Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
 temática. Dado que una agrupación real es subjetiva y puede variar dependiendo de quién
@@ -79,15 +79,16 @@ consideren más representativas de cada documento, etc. Es un apartado libre don
 uno debe decidir qué algoritmo diseña para realizarlo.
 Los diferentes grupos resultantes se deben mostrar así:
 
-_Cluster 1_
+> _Cluster 1_
 
-_4453495 - The expanding syndrome of amyotrophic lateral sclerosis:_
+> _4453495 - The expanding syndrome of amyotrophic lateral sclerosis:_
 
-_a clinical and molecular odyssey_
+> _a clinical and molecular odyssey_
 
-_4443026 - Miro1 deficiency in amyotrophic lateral sclerosis_
+> _4443026 - Miro1 deficiency in amyotrophic lateral sclerosis_
 
-_Cluster..._
+> _Cluster..._
+
 
 10. Calcular ciertas estadísticas relacionadas con los grupos de documentos similares: número
 de grupos; número medio de documentos por grupo: número medio de artículos científicos
