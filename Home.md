@@ -54,11 +54,17 @@ _Sections: (El listado de las diferentes secciones)_
 Si se trata de un documento de Wikipedia, se tiene que mostrar así:
 
 _- - - - - - - - - - - - - - -_
+
 _Title: Texto correspondiente al título (Año publicación)_
+
 _Introduction : Texto correspondiente al resumen_
+
 _Section number : Número entero indicando el número de secciones_
+
 _Sections:_
+
 _El listado de las diferentes secciones_
+
 _- - - - - - - - - - - - - - -_
 
 9. Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
