@@ -2,9 +2,16 @@
 
 ## Descripción
 Se quiere disponer de un programa en Ruby que sea capaz de procesar una colección de
-documentos científicos con el fin de conocer diferente información relacionada con ellos. 
+documentos científicos con el fin de conocer diferente información relacionada con ellos. Hay dos tipos de documentos: documentos científicos y descripciones de enfermedades obtenidas de Wikipedia. Un ejemplo
+de documento con información obtenida de Wikipedia.
 
-El formato de cada documento es el siguiente:
+El formato de cada descripción de enfermedad de la Wikipedia es la siguiente:
+- En la primera línea aparece un identificador de documento.
+- En la segunda línea aparece el año de la última actualización del documento.
+- En la tercera línea aparece el título del documento, que en este caso coincide con el nombre de la enfermedad rara que se describe.
+- A partir de ahí cada nueva sección del artículo (ya sea el resumen, introducción, conclusiones, etc.) se encuentra separada del resto por los símbolos “- -“ y “- -“.
+
+El formato de cada documento científico es el siguiente:
 - En la primera línea aparece el nombre de la revista en la que se ha publicado el
 artículo.
 - En la segunda línea aparece un identificador del artículo.
@@ -44,6 +51,16 @@ _Section number: Número entero indicando el número de secciones_
 
 _Sections: (El listado de las diferentes secciones)_
 
+Si se trata de un documento de Wikipedia, se tiene que mostrar así:
+
+_- - - - - - - - - - - - - - -_
+_Title: Texto correspondiente al título (Año publicación)_
+_Introduction : Texto correspondiente al resumen_
+_Section number : Número entero indicando el número de secciones_
+_Sections:_
+_El listado de las diferentes secciones_
+_- - - - - - - - - - - - - - -_
+
 9. Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
 temática. Dado que una agrupación real es subjetiva y puede variar dependiendo de quién
 la haga (diferentes personas leyendo los mismos artículos podrían agruparlos en grupos
@@ -66,6 +83,11 @@ _4443026 - Miro1 deficiency in amyotrophic lateral sclerosis_
 
 _Cluster..._
 
+10. Calcular ciertas estadísticas relacionadas con los grupos de documentos similares: número
+de grupos; número medio de documentos por grupo: número medio de artículos científicos
+y número medio de documentos de Wikipedia por grupo; número de grupos con todos los
+documentos de la misma fecha y número de grupos con documentos de fechas variadas y
+número de grupos con solo un documento.
 
 ## Ejemplos de acrónimos y sus formas expandidas:
 1. HSF <-> Heat shock transcription factor
