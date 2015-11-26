@@ -67,7 +67,7 @@ Si se trata de un documento de Wikipedia, se tiene que mostrar así:
 
 > _- - - - - - - - - - - - - - -_
 
-9. Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
+9 . Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
 temática. Dado que una agrupación real es subjetiva y puede variar dependiendo de quién
 la haga (diferentes personas leyendo los mismos artículos podrían agruparlos en grupos
 distintos), cada alumno establecerá los criterios que le parezcan más convenientes para
@@ -90,7 +90,7 @@ Los diferentes grupos resultantes se deben mostrar así:
 > _Cluster..._
 
 
-10. Calcular ciertas estadísticas relacionadas con los grupos de documentos similares: número
+10 . Calcular ciertas estadísticas relacionadas con los grupos de documentos similares: número
 de grupos; número medio de documentos por grupo: número medio de artículos científicos
 y número medio de documentos de Wikipedia por grupo; número de grupos con todos los
 documentos de la misma fecha y número de grupos con documentos de fechas variadas y
